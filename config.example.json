@@ -1,0 +1,69 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 4318,
+    "token": ""
+  },
+  "models": {
+    "v4-pro": {
+      "description": "DeepSeek V4 Pro. Set DEEPSEEK_API_KEY in your shell.",
+      "codex": {
+        "base_url": "https://api.deepseek.com/v1",
+        "api_key_env": "DEEPSEEK_API_KEY",
+        "model": "deepseek-v4-pro",
+        "protocol": "openai-chat"
+      },
+      "claude": {
+        "base_url": "https://api.deepseek.com/anthropic",
+        "api_key_env": "DEEPSEEK_API_KEY",
+        "model": "deepseek-v4-pro",
+        "protocol": "anthropic"
+      }
+    },
+    "v4-flash": {
+      "description": "DeepSeek V4 Flash. Set DEEPSEEK_API_KEY in your shell.",
+      "codex": {
+        "base_url": "https://api.deepseek.com/v1",
+        "api_key_env": "DEEPSEEK_API_KEY",
+        "model": "deepseek-v4-flash",
+        "protocol": "openai-chat"
+      },
+      "claude": {
+        "base_url": "https://api.deepseek.com/anthropic",
+        "api_key_env": "DEEPSEEK_API_KEY",
+        "model": "deepseek-v4-flash",
+        "protocol": "anthropic"
+      }
+    },
+    "dap-default": {
+      "description": "DAP OpenAI-compatible chat endpoint. Replace model with the real DAP model id.",
+      "codex": {
+        "base_url": "http://itokens.sourcefind.cn:10087/v1/chat/completions",
+        "api_key_env": "DAP_API_KEY",
+        "model": "replace-with-dap-model",
+        "protocol": "openai-chat"
+      },
+      "claude": {
+        "base_url": "http://itokens.sourcefind.cn:10087/v1/chat/completions",
+        "api_key_env": "DAP_API_KEY",
+        "model": "replace-with-dap-model",
+        "protocol": "openai-chat"
+      }
+    },
+    "dap-fast": {
+      "description": "DAP second model example. Rename and replace model with the real DAP model id.",
+      "codex": {
+        "base_url": "http://itokens.sourcefind.cn:10087/v1/chat/completions",
+        "api_key_env": "DAP_API_KEY",
+        "model": "replace-with-dap-fast-model",
+        "protocol": "openai-chat"
+      },
+      "claude": {
+        "base_url": "http://itokens.sourcefind.cn:10087/v1/chat/completions",
+        "api_key_env": "DAP_API_KEY",
+        "model": "replace-with-dap-fast-model",
+        "protocol": "openai-chat"
+      }
+    }
+  }
+}

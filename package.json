@@ -1,0 +1,17 @@
+{
+  "name": "model-switch",
+  "version": "0.1.0",
+  "description": "Local AI model gateway and config switcher for coding agents.",
+  "type": "module",
+  "bin": {
+    "model-switch": "./bin/model-switch.mjs"
+  },
+  "scripts": {
+    "doctor": "node ./bin/model-switch.mjs doctor",
+    "serve": "node ./bin/model-switch.mjs serve"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
